@@ -1,5 +1,10 @@
 # Progress Log
 
+## 2026-12-03 — Machine check-in hook step
+
+- Added the repo-local MACHINE CHECK-IN HOOK section to `start.ai` (in Session Startup Sequence, before the numbered steps) and copied `scripts/check-checkin-hook.sh` and `scripts/check-checkin-hook.ps1` from `fishdan/fishdan-terraform` main.
+- Spec `0.011-machine-checkin-hook`. No Apps Script, site, workflow, or secrets change.
+
 ## 2026-09-01 — Welcome site chrome
 
 - Added SpecKit `0.010-welcome-site`. Every page now has a sticky header with Home / Sign the guestbook / See the guestbook.
